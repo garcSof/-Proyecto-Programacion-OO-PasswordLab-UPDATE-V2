@@ -1,0 +1,31 @@
+Contraseñas recuperadas : 5
+Tiempo de ejecución     : 0.0413 s
+
+Archivos de visualización generados:
+  cracked_passwords_bar.png
+  password_length_pie.png
+  password_length_histogram.png
+
+Recomendaciones por usuario:
+----------------------------------------
+Usuario : user1  |  Contraseña : guadalajara
+  • Evita palabras del diccionario completas, incluso en español o con sustituciones obvias (a->@, e->3).
+  • Activa la autenticación en dos pasos (2FA) en tus cuentas importantes.
+
+Usuario : user2  |  Contraseña : monterrey
+  • Una contraseña segura tiene mínimo 12 caracteres; apunta a 16 o más.
+  • No uses datos personales públicos: equipos favoritos, nombres de mascotas o apodos.
+
+Usuario : user3  |  Contraseña : chilango
+  • Usa un gestor de contraseñas (como bitwarden o keePass) para generar y guardar claves seguras.
+  • Evita usar tu nombre, ciudad o fecha de nacimiento en la contraseña.
+
+Usuario : user5  |  Contraseña : lupita123
+  • Verifica si tu correo fue filtrado en https://haveibeenpwned.com
+  • Combina al menos 3 tipos de caracteres: mayúsculas, números y símbolos (!@#$%).
+
+Usuario : user4  |  Contraseña : chingon
+  La contraseña tiene menos de 8 caracteres — muy fácil de crackear por fuerza bruta.
+  • Usa una frase larga como: “miperrosellama$ramon2016” — fácil de recordar, difícil de crackear.
+  • Las contraseñas con años recientes (2023, 2024) son predecibles; evítalas.
+
